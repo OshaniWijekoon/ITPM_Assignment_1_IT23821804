@@ -1,0 +1,9 @@
+Project Description
+
+This project focuses on evaluating the accuracy of a Sinhala transliteration system that converts chat-style Singlish text into Sinhala. The system tested is an online application that allows users to input informal Sinhala written using English characters and receive the corresponding Sinhala output.
+
+The main objective of this project is to identify scenarios where the system fails to produce correct transliterations. A total of fifty negative test cases were designed based on different types of Singlish inputs such as questions, commands, slang expressions, mixed English phrases, and inputs containing numbers, dates, and emojis.
+
+All identified test cases were automated using Playwright. The automation script inputs Singlish text into the application, captures the generated Sinhala output, and compares it with the expected result. The results are recorded in an Excel file, highlighting mismatches between expected and actual outputs.
+
+This approach helps to systematically analyze the weaknesses of the transliteration system and provides insight into areas where accuracy can be improved.
