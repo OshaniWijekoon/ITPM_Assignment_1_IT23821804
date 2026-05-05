@@ -1,7 +1,7 @@
 ## Author
 
-Student Name: <Wijekoon M K G O K>
-Registration Number: <IT23821804>
+Student Name: Wijekoon M K G O K
+Registration Number: IT23821804
 # ITPM_Assignment_1_IT23821804
 ITPM_Assignment1
 
