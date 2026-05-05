@@ -1,3 +1,10 @@
+## Author
+
+Student Name: <Wijekoon M K G O K>
+Registration Number: <IT23821804>
+# ITPM_Assignment_1_IT23821804
+ITPM_Assignment1
+
 # Transliteration Accuracy Testing using Playwright
 
 ## Overview
@@ -76,9 +83,3 @@ python test_automation.py --excel "Assignment_1_Test_Cases.xlsx"
 * Performance, security, and backend testing are not included
 * All test cases are designed to identify incorrect transliteration behavior
 
-## Author
-
-Student Name: <Wijekoon M K G O K>
-Registration Number: <IT23821804>
-# ITPM_Assignment_1_IT23821804
-ITPM_Assignment1
